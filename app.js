@@ -617,7 +617,7 @@
           (order) => `
           <div class="order-card">
             <div class="order-card-head">
-              <strong>طلب #${escapeHtml(order.code)}</strong>
+              <strong>طلب <span dir="ltr" style="unicode-bidi:isolate;">#${escapeHtml(order.code)}</span></strong>
               <span style="font-weight:700; color: var(--accent);">${formatPrice(order.totalBase)}</span>
             </div>
             <div class="order-card-meta">
