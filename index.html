@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دكان النيل | خيرات السودان بلمسة عصرية</title>
+  <meta name="description" content="متجر إلكتروني صغير بنكهة سودانية خفيفة يضم أجود بن الجبنة، كركديه كردفان، التبلدي، سمسم القضارف، وبخور الصندل الأصلي." />
+  <meta property="og:title" content="دكان النيل | خيرات السودان بلمسة عصرية" />
+  <meta property="og:description" content="منتجات سودانية مختارة بعناية وتغليف عصري يصل إلى باب بيتك." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Reem+Kufi:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Announcement -->
+  <div class="announcement">
+    حبابك في دكان النيل — شحن مجاني للطلبات فوق الحد المحدد، وخصم 10% بكود <code>NEEL10</code>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="دكان النيل - الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <!-- Minimal stylized Nubian diamond / wave mark -->
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l8 9-8 9-8-9 8-9z" />
+            <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">دكان النيل</span>
+          <span class="brand-tagline">خيرات السودان بلمسة خفيفة</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="روابط رئيسية">
+        <a href="#catalog">المتجر</a>
+        <a href="#story">حكايتنا</a>
+        <a href="#footer">تواصل معنا</a>
+      </nav>
+
+      <div class="header-actions">
+        <label for="currencySelect" class="sr-only">اختيار العملة</label>
+        <select id="currencySelect" class="currency-select" aria-label="العملة">
+          <option value="EGP">ج.م</option>
+          <option value="SDG">ج.س</option>
+          <option value="SAR">ر.س</option>
+        </select>
+
+        <button type="button" id="ordersBtn" class="icon-btn" aria-label="عرض طلباتي">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2" />
+            <rect x="9" y="3" width="6" height="4" rx="1" />
+            <path d="M9 12h6M9 16h4" />
+          </svg>
+          <span class="orders-label">طلباتي</span>
+        </button>
+
+        <button type="button" id="cartToggleBtn" class="icon-btn cart-btn" aria-label="فتح سلة التسوق">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 01-8 0" />
+          </svg>
+          <span>السلة</span>
+          <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <img
+            src="assets/hero.jpg"
+            alt="إبريق جبنة سوداني فخاري يسكب قهوة ساخنة بجانب كركديه كردفان وهيل أخضر"
+            class="hero-image"
+          />
+          <div class="hero-content">
+            <div class="hero-eyebrow">يا مرحب · تشكيلة مختارة</div>
+            <h1 class="hero-title">نكهة السودان الدافئة، في دكان بسيط وسمح</h1>
+            <p class="hero-desc">
+              جمعنا لك أطيب الخيرات السودانية من بنّ الجبنة وكركديه كردفان والتبلدي الطبيعي وحتى بخور الصندل، بتغليف أنيق وطعم أصيل يوصل لحد بابك.
+            </p>
+            <div class="hero-actions">
+              <a href="#catalog" class="btn btn-primary">تصفح المنتجات</a>
+              <button type="button" id="bundleQuickBtn" class="btn btn-secondary">صندوق الضيافة</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Value Strip -->
+        <div class="values-strip">
+          <div class="value-item">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="value-title">مصدر موثوق ونقي</h2>
+              <p class="value-desc">محاصيل مختارة من كردفان والقضارف بدون إضافات أو ألوان صناعية.</p>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="value-title">تحميص وتعبئة طازجة</h2>
+              <p class="value-desc">يُعبّأ كل طلب بعناية لحفظ الرائحة الزكية والطعم حتى يصلك.</p>
+            </div>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2" />
+                <path d="M16 8h4l3 3v5h-7V8z" />
+                <circle cx="5.5" cy="18.5" r="2.5" />
+                <circle cx="18.5" cy="18.5" r="2.5" />
+              </svg>
+            </div>
+            <div>
+              <h2 class="value-title">دفع وتوصيل مريح</h2>
+              <p class="value-desc">متاح الدفع عند الاستلام أو عبر التحويل البنكي (بنكك).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="nubian-band" aria-hidden="true"></div>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">مختارات الدكان</p>
+            <h2 class="section-title">كل ما تحتاجه لضيافة سودانية رايقة</h2>
+          </div>
+          <p id="resultsCount" class="section-subtitle">6 منتجات متوفرة</p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" role="tablist" aria-label="تصفية حسب الفئة">
+            <button type="button" class="filter-pill active" data-category="all" role="tab" aria-selected="true">الكل</button>
+            <button type="button" class="filter-pill" data-category="drinks" role="tab" aria-selected="false">قهوة ومشروبات</button>
+            <button type="button" class="filter-pill" data-category="pantry" role="tab" aria-selected="false">خيرات طبيعية</button>
+            <button type="button" class="filter-pill" data-category="hospitality" role="tab" aria-selected="false">بخور وضيافة</button>
+          </div>
+
+          <div class="search-wrap">
+            <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="M21 21l-4.35-4.35" />
+            </svg>
+            <input
+              type="search"
+              id="searchInput"
+              class="search-input"
+              placeholder="ابحث عن جبنة، كركديه، بخور..."
+              aria-label="ابحث في المنتجات"
+            />
+          </div>
+        </div>
+
+        <div id="productGrid" class="product-grid" aria-live="polite">
+          <!-- Rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story Section -->
+    <section id="story" class="story-section">
+      <div class="container">
+        <div class="story-card">
+          <div>
+            <p class="section-kicker">حكايتنا</p>
+            <p class="story-quote">«الفكرة بسيطة: نُقدّم ذوق البيت السوداني الأصيل بهدوء وأناقة تناسب يومك.»</p>
+            <p class="story-copy">
+              بدأت فكرة <strong>دكان النيل</strong> من شوقنا لريحة الجبنة بالهيل في الصباح، وكباية الكركديه البارد بعد الظهر، ودخان الصندل الخفيف في البيوت الدافئة. لذلك اخترنا 6 منتجات فقط — لكن كل واحد فيها منتقى بعناية ليكون إضافة حقيقية لمطبخك أو هدية جميلة لمن تحب.
+            </p>
+          </div>
+
+          <div class="story-stats">
+            <div class="stat-box">
+              <div class="stat-num">100%</div>
+              <div class="stat-label">مكونات طبيعية</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">6</div>
+              <div class="stat-label">منتجات مختارة بعناية</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">48 س</div>
+              <div class="stat-label">تجهيز وشحن سريع</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">4.9</div>
+              <div class="stat-label">تقييم العملاء</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="nubian-band" aria-hidden="true"></div>
+
+  <!-- Footer -->
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l8 9-8 9-8-9 8-9z" />
+                <circle cx="12" cy="12" r="2.2" fill="currentColor" stroke="none" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">دكان النيل</span>
+              <span class="brand-tagline">خيرات السودان بلمسة خفيفة</span>
+            </span>
+          </div>
+          <p class="footer-desc">
+            متجر ويب تجريبي صغير بواجهة عربية عصرية ونكهة سودانية دافئة. يعمل بالكامل في المتصفح مع حفظ السلة والطلبات محلياً.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">روابط سريعة</h3>
+          <ul class="footer-links">
+            <li><a href="#catalog">كل المنتجات</a></li>
+            <li><a href="#story">حكاية الدكان</a></li>
+            <li><a href="#top" id="footerCartLink">سلة التسوق</a></li>
+            <li><a href="#top" id="footerOrdersLink">سجل الطلبات</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">التواصل والملاحظات</h3>
+          <ul class="footer-links">
+            <li>البريد: hello@dukkan-alneel.example</li>
+            <li>الواتساب: 0000 000 100 20+</li>
+            <li>ساعات العمل: 10 ص – 9 م</li>
+            <li>كود خصم تجريبي: <strong>NEEL10</strong></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 دكان النيل — صُنع بحب وبساطة.</span>
+        <span>جاهز للاستضافة على GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Shared Overlay -->
+  <div id="overlay" class="overlay" aria-hidden="true"></div>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+    <div class="drawer-header">
+      <h2 id="cartDrawerTitle" class="drawer-title">سلة التسوق</h2>
+      <button type="button" id="closeCartBtn" class="close-btn" aria-label="إغلاق السلة">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="shippingProgress" class="shipping-progress">
+      <span id="shippingText">أضف منتجات للحصول على شحن مجاني</span>
+      <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+      <!-- Rendered by app.js -->
+    </div>
+
+    <div id="drawerFooter" class="drawer-footer" hidden>
+      <form id="promoForm" class="promo-row">
+        <input type="text" id="promoInput" class="promo-input" placeholder="كود الخصم (جرّب NEEL10)" aria-label="كود الخصم" />
+        <button type="submit" class="btn btn-secondary" style="padding: 8px 16px; font-size: 0.85rem;">تطبيق</button>
+      </form>
+      <p id="promoMsg" class="promo-msg" hidden></p>
+
+      <div class="summary-lines">
+        <div class="summary-line">
+          <span>المجموع الفرعي</span>
+          <span id="subtotalText">0</span>
+        </div>
+        <div id="discountLine" class="summary-line discount" hidden>
+          <span>الخصم (10%)</span>
+          <span id="discountText">0</span>
+        </div>
+        <div class="summary-line">
+          <span>التوصيل</span>
+          <span id="shippingFeeText">0</span>
+        </div>
+        <div class="summary-line total">
+          <span>الإجمالي</span>
+          <span id="totalText">0</span>
+        </div>
+      </div>
+
+      <button type="button" id="checkoutBtn" class="btn btn-primary btn-block">إتمام الطلب</button>
+    </div>
+  </aside>
+
+  <!-- Product Quick-View Modal -->
+  <div id="productModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="qvTitle">
+    <div class="modal-header">
+      <span class="modal-title">تفاصيل المنتج</span>
+      <button type="button" class="close-btn" data-close-modal="productModal" aria-label="إغلاق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div id="productModalBody" class="modal-body">
+      <!-- Rendered by app.js -->
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkoutModal" class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-header">
+      <h2 id="checkoutTitle" class="modal-title">تأكيد الطلب</h2>
+      <button type="button" class="close-btn" data-close-modal="checkoutModal" aria-label="إغلاق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body">
+      <form id="checkoutForm">
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="customerName">الاسم الكامل</label>
+            <input id="customerName" name="name" type="text" required placeholder="مثال: أحمد عثمان" />
+          </div>
+          <div class="form-field">
+            <label for="customerPhone">رقم الهاتف / واتساب</label>
+            <input id="customerPhone" name="phone" type="tel" required placeholder="01xxxxxxxxx" />
+          </div>
+          <div class="form-field full">
+            <label for="customerCity">المدينة / المنطقة</label>
+            <input id="customerCity" name="city" type="text" required placeholder="مثال: القاهرة - مدينة نصر" />
+          </div>
+          <div class="form-field full">
+            <label for="customerAddress">العنوان التفصيلي</label>
+            <textarea id="customerAddress" name="address" rows="2" required placeholder="اسم الشارع، رقم العمارة أو الشقة"></textarea>
+          </div>
+          <div class="form-field full">
+            <label>طريقة الدفع</label>
+            <div class="pay-options">
+              <label class="pay-option">
+                <input type="radio" name="payment" value="الدفع عند الاستلام" checked />
+                <span>الدفع عند الاستلام</span>
+              </label>
+              <label class="pay-option">
+                <input type="radio" name="payment" value="تحويل بنكك" />
+                <span>تحويل بنكك (Bankak)</span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <div class="checkout-summary">
+          <span>المبلغ المطلوب</span>
+          <span id="checkoutTotalText">0</span>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary btn-block">تأكيد وإرسال الطلب</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Confirmation Modal -->
+  <div id="confirmModal" class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="confirmTitle">
+    <div class="modal-header">
+      <h2 id="confirmTitle" class="modal-title">وصلنا طلبك</h2>
+      <button type="button" class="close-btn" data-close-modal="confirmModal" aria-label="إغلاق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div id="confirmModalBody" class="modal-body"></div>
+  </div>
+
+  <!-- Orders History Modal -->
+  <div id="ordersModal" class="modal modal-sm" role="dialog" aria-modal="true" aria-labelledby="ordersTitle">
+    <div class="modal-header">
+      <h2 id="ordersTitle" class="modal-title">طلباتي السابقة</h2>
+      <button type="button" class="close-btn" data-close-modal="ordersModal" aria-label="إغلاق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+    <div id="ordersModalBody" class="modal-body"></div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
